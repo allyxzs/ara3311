@@ -1,0 +1,33 @@
+{
+ "n": 3311,
+ "name": "Prime Numbers Pattern Finder",
+ "function": "spots the pattern in prime numbers from three values and predicts a later term",
+ "palette": "#a78bfa",
+ "layout": "orbit",
+ "port": 33110,
+ "defaults": [
+  2.0,
+  4.0,
+  8.0,
+  12.0
+ ],
+ "result": [
+  134.0,
+  2.0,
+  2.0,
+  3.0
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"30\" cy=\"35\" r=\"11\" fill=\"#a78bfa\"/><circle cx=\"62\" cy=\"35\" r=\"11\" fill=\"#a78bfa\" opacity=\".65\"/><circle cx=\"92\" cy=\"35\" r=\"11\" fill=\"#a78bfa\" opacity=\".4\"/><circle cx=\"46\" cy=\"72\" r=\"11\" fill=\"#a78bfa\" opacity=\".8\"/><circle cx=\"78\" cy=\"72\" r=\"11\" fill=\"#a78bfa\"/></svg>"
+}
