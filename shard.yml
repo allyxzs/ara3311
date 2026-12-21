@@ -1,0 +1,10 @@
+name: ara3311
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Prime Numbers Pattern Finder — spots the pattern in prime numbers from three values and predicts a later term (ARA 3311, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3311:
+    main: src/main.cr
